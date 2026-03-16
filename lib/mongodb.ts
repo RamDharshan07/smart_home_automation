@@ -14,9 +14,6 @@ export async function getDb(): Promise<Db> {
 
   if (!client) {
     client = new MongoClient(uri);
-  }
-
-  if (!client.topology?.isConnected()) {
     await client.connect();
   }
 
@@ -24,3 +21,4 @@ export async function getDb(): Promise<Db> {
   return db;
 }
 
+//
