@@ -1,6 +1,6 @@
 import { MongoClient, Db } from "mongodb";
 
-const uri = process.env.MONGODB_URI || "mongodb://127.0.0.1:27017/smart_home";
+const uri = process.env.MONGODB_URI ?? "";
 
 if (!uri) {
   throw new Error("MONGODB_URI environment variable is not set");
