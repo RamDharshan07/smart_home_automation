@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "author": "smart_home_auto",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": -12, "left": -8, "attrs": {} },
+    { "type": "wokwi-led", "id": "led1", "top": 152, "left": 252, "attrs": { "color": "yellow" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 172, "left": 152, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:2", "r1:1", "green", [ "h120" ] ],
+    [ "r1:2", "led1:A", "green", [ "h60" ] ],
+    [ "led1:C", "esp:GND.1", "black", [ "v-12", "h-220" ] ]
+  ]
+}
